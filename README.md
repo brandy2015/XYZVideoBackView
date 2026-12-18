@@ -1,5 +1,12 @@
+# XYZVideoBackView
+
+## 当前维护方式 / Maintained distribution
+
+只维护 Swift Package Manager。Xcode → Add Package Dependencies，使用 `https://github.com/brandy2015/XYZVideoBackView.git`，选择 **Branch: `main`**，链接 `XYZVideoBackView`。最低 iOS/iPadOS 18，使用 Swift 6 语言模式。现有应用应提交 `Package.resolved`，并移除同一产品及共有依赖的 CocoaPods 链接，避免重复链接。
+
+SwiftPM is the only maintained distribution. Add the URL above using the `main` branch and select `XYZVideoBackView`. Existing CocoaPods releases and tags remain available but receive no new updates. Any CocoaPods instructions below are historical only. [Historical source](https://github.com/brandy2015/XYZVideoBackView/tree/c4d748eef2bd18b7978c5663a7aa085936ad874f) · [SwiftPM details](SPM_SUPPORT.md).
+
 [![License MIT](https://img.shields.io/badge/license-MIT-green.svg?style=flat)](https://github.com/cywd/FitRefresh/blob/master/LICENSE) 
-[![CocoaPods](http://img.shields.io/cocoapods/v/XYZVideoBackView.svg?style=flat)](http://cocoapods.org/?q=XYZVideoBackView)
 
 
 
@@ -22,8 +29,7 @@ Easy way in Swift
 
 ## Installation
 
-### CocoaPods
-
+### CocoaPods（历史资料，不再维护）
 ``` ruby
 pod 'XYZVideoBackView'
 ```
@@ -37,12 +43,12 @@ Import XYZVideoBackView
 
 ## Swift Package Manager / Swift 包管理器
 
-SPM migration is available on the `spm-ios18` branch. Requires iOS/iPadOS 18+, Swift 6 language mode and a toolchain supporting Swift tools 6.2. Existing CocoaPods requirements above remain historical and have not been revalidated.
+SPM migration is available on the `main` branch. Requires iOS/iPadOS 18+, Swift 6 language mode and a toolchain supporting Swift tools 6.2. Existing CocoaPods requirements above remain historical and have not been revalidated.
 
-SPM 迁移分支支持 iOS/iPadOS 18 及以上，使用 Swift 6 语言模式。Xcode 中选择 File > Add Package Dependencies，输入仓库地址并选择 Branch: `spm-ios18`。
+SPM 迁移分支支持 iOS/iPadOS 18 及以上，使用 Swift 6 语言模式。Xcode 中选择 File > Add Package Dependencies，输入仓库地址并选择 Branch: `main`。
 
 ```swift
-.package(url: "https://github.com/brandy2015/XYZVideoBackView.git", branch: "spm-ios18")
+.package(url: "https://github.com/brandy2015/XYZVideoBackView.git", branch: "main")
 ```
 
 Add the `XYZVideoBackView` product to your target, then `import XYZVideoBackView`. No third-party dependencies. Supply video resources in the host app. Remove the corresponding Pod from a migrated target to avoid duplicate modules. Do not remove the Podspec.
